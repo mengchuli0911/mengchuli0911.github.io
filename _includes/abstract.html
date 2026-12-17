@@ -1,0 +1,8 @@
+<details class="abstract{% if include.compact %} note-abstract{% else %} paper-abstract{% endif %}">
+  <summary{% if include.compact %} title="Abstract"{% endif %}>
+    <span{% if include.compact %} class="visually-hidden"{% endif %}>Abstract<span class="visually-hidden"> for {{ include.item.title | escape }}</span></span>
+  </summary>
+  <div class="abstract-body">
+    <p>{% if include.compact %}<strong>Abstract.</strong> {% endif %}{{ include.item.abstract | escape }}</p>
+  </div>
+</details>

@@ -14,10 +14,7 @@ description: "AI-generated notes from Mengchu Li’s personal study."
     {% if note.category and note.category != empty %}<span class="note-category">{{ note.category | escape }}</span>{% endif %}
   </div>
   {% if note.abstract and note.abstract != empty %}
-  <details class="note-abstract">
-    <summary title="Abstract"><span class="visually-hidden">Abstract for {{ note.title | escape }}</span></summary>
-    <p>{{ note.abstract | escape }}</p>
-  </details>
+  {% include abstract.html item=note compact=true %}
   {% endif %}
 </article>
 {% else %}
