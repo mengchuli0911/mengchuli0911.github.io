@@ -145,9 +145,13 @@ h1 {
   margin:0 0 var(--space-section);
 }
 
+.bio,.notes-intro {
+  font:inherit;
+  color:var(--muted);
+}
+
 .bio {
   max-width:640px;
-  color:var(--muted);
 }
 
 .bio p {
@@ -834,11 +838,7 @@ footer {
 
 
 .notes-intro {
-  max-width:68ch;
-  margin:0;
-  color:var(--muted);
-  font-size:17px;
-  margin-bottom:var(--space-section);
+  margin:0 0 var(--space-section);
 }
 
 .study-note {
