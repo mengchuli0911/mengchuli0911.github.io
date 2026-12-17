@@ -38,36 +38,15 @@ bundle exec jekyll build
 
 输出目录为 `_site/`，只修改源码，不编辑或提交生成结果。依赖版本记录在 `Gemfile.lock` 中。
 
-### 手动推送
+### 发布整站
 
-本地项目已连接到 `https://github.com/mengchuli0911/mengchuli0911.github.io.git`，目标分支为 `main`。在已登录 GitHub 的终端或 Git 客户端中推送已有提交即可：
-
-```sh
-git push origin main
-```
-
-如果终端直连 GitHub 超时，而 VPN 使用系统代理，可仅为本次推送指定代理。当前机器检测到的代理地址如下；换机器或代理端口后应按实际情况调整：
+在 `codex/jekyll-source` 分支维护源码。修改后先提交，再在项目根目录运行以下命令。
 
 ```sh
-git -c http.proxy=http://127.0.0.1:7892 push origin main
+sh publish.sh
 ```
 
-需要事先通过本机 Git 客户端或凭据管理器完成 GitHub 登录。不要将密码或 Token 写入项目文件。
-
-### GitHub Pages 设置
-
-这份源码使用 GitHub Pages 支持的 Jekyll 3.10 和 jekyll-sitemap，无需自定义部署工作流。仓库 Settings → Pages 中设置：
-
-- Source：**Deploy from a branch**
-- Branch：**main**
-- Folder：**/ (root)**
-
-不要选择 `_site` 或 `docs`，也不要额外添加 `.nojekyll`。从分支发布时 GitHub 会自行构建源码。
-
-推送后查看仓库 Actions 中的 Pages 构建／部署任务，成功后访问 https://mengchuli0911.github.io/ 。本地验证通过并不代表线上已部署，最终以上述任务结果为准。
-
-官方说明：https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
+脚本在临时目录中构建，向 GitHub 同时推送源码分支和静态网站。GitHub Pages 继续使用 `main` 根目录，`.nojekyll` 让 Pages 直接发布静态文件。请在源码分支编辑内容，直接修改 `main` 的静态文件会在下次发布时被覆盖。
 
 ## 文件结构
 
