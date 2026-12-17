@@ -105,14 +105,9 @@ nav a {
   color:var(--muted);
 }
 
-nav a[aria-current=page] {
-  text-decoration:underline;
-  text-decoration-thickness:1px;
-  text-underline-offset:6px;
-}
-
 nav a:hover,nav a[aria-current=page] {
   color:var(--accent);
+  text-decoration:none;
 }
 
 button {
