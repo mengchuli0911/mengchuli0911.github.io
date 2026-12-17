@@ -1,0 +1,7 @@
+- title: "On OpenAI’s Proof of Fujita’s Freeness Conjecture"
+  pdf: "/assets/docs/ai-notes/On OpenAI's Proof of Fujita's Freeness Conjecture.pdf"
+  category: "Proof rewrite"
+  abstract: >-
+    We present an asymptotic version of OpenAI’s proof of Fujita’s freeness conjecture.
+    We explain how minimizing a functional on valuations leads to the construction of
+    an isolated non-klt point.

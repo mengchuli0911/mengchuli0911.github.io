@@ -1,6 +1,6 @@
 # Mengchu Li’s personal website
 
-基于 Jekyll 的自定义学术主页，包含 About me、CV、Publications 页面。支持跟随系统和手动切换深浅色，无需 Minimal Mistakes 或前端构建工具。
+基于 Jekyll 的自定义学术主页，包含 About me、CV、Publications 和 AI Notes 页面。支持跟随系统和手动切换深浅色，无需 Minimal Mistakes 或前端构建工具。
 
 ## 内容维护
 
@@ -8,6 +8,7 @@
 - 论文：编辑 `_data/publications.yml`；首页和 Publications 页自动使用同一份列表，自动将预印本放在最前面，已发表文章按发表日期从新到旧排列；预印本之间也按日期倒序。每篇填写 `status: preprint` 或 `status: published`，以及带引号的 `date: "YYYY-MM-DD"`（已发表论文取首次在线发表日期，预印本取首次提交日期）。`year` 保持引用中使用的年份。`abstract` 字段保存摘要，仅在 Publications and preprints 页面显示折叠按钮；预印本无需填写 `doi`。
 - 姓名、邮箱、照片、地址与 CV 路径：编辑 `_data/profile.yml`。首页图标也在此维护：`instagram`、`bilibili`、`film`、`gallery` 填写完整链接；Instagram 和 bilibili 留空时隐藏，观影与摄影留空时显示不可点击的灰色预留项；Email 和 GitHub 使用 `email`、`github`。图标具有可读标签和悬停提示。
 - CV 页面内容：编辑 `_data/cv.yml`（经历、教育、奖项等）；布局为 `_layouts/cv.html`，页面入口为 `_pages/cv.md`；PDF 替换 `assets/docs/mengchu_cv.pdf`。
+- AI Notes：将 PDF 放入 `assets/docs/ai-notes/`，在 `_data/ai_notes.yml` 按示例添加条目。用 `category` 填写右侧标签，例如证明改写用 `Proof rewrite`，学习笔记用 `Study notes`。标签和摘要均可省略。页面简介在 `_pages/ai-notes.md`。
 - 导航：编辑 `_data/navigation.yml`。
 - 新增页面：在 `_pages` 新建 Markdown 文件，设置 `layout: page`、`title`、`permalink`，再添加导航条目即可。
 - 样式：`assets/css/site.css`；布局：`_layouts`。
